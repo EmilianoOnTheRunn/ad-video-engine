@@ -1,0 +1,18 @@
+product_name: Northstar Workflow
+product_description: A fictional workspace that packages repeatable operational workflows for review.
+target_audience: small teams that want a clear, reviewable campaign package
+offer_or_cta: Explore the fictional product brief
+pain_points:
+  - repetitive coordination consumes time every week
+  - campaign decisions are difficult to review across tools
+  - creative experiments are hard to reproduce consistently
+proof_points:
+  - creates stable artifacts from one structured brief
+  - separates planning from rendering
+  - keeps every output reviewable before publication
+brand_tone: cinematic, sharp, practical, premium, confident
+assets:
+  logos: []
+  screenshots: []
+  product_clips: []
+  testimonials: []
